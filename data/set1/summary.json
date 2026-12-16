@@ -1,0 +1,49 @@
+{
+  "video": "data/videos/set1_trimmed.mp4",
+  "set": 1,
+  "fps": 30.0,
+  "frames": 336,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "hfov_deg_assumed": 70.0,
+  "sweep_deg_estimate": 59.9,
+  "pan_speed_deg_per_s": {
+    "median": 4.74,
+    "p90": 9.59,
+    "max": 22.56
+  },
+  "sharpness_median": 2533.4,
+  "sharp_frames": 336,
+  "selection": {
+    "mode": "overlap 0.6",
+    "chosen_src_frames": [
+      2,
+      148,
+      304
+    ]
+  },
+  "long_side": 1280,
+  "saved": [
+    {
+      "file": "frame_000.jpg",
+      "src_frame": 2,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "frame_001.jpg",
+      "src_frame": 148,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "frame_002.jpg",
+      "src_frame": 304,
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "warnings": []
+}

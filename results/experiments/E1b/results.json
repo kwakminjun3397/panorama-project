@@ -1,0 +1,218 @@
+[
+  {
+    "version": "V0 Baseline",
+    "condition": "Downscale 1.5x",
+    "bilinear": false,
+    "gaussian_weight": false,
+    "matches": 246,
+    "correct_matches": 138,
+    "precision": 0.5609756097560976
+  },
+  {
+    "version": "V0 Baseline",
+    "condition": "Downscale 2.0x",
+    "bilinear": false,
+    "gaussian_weight": false,
+    "matches": 144,
+    "correct_matches": 87,
+    "precision": 0.6041666666666666
+  },
+  {
+    "version": "V0 Baseline",
+    "condition": "Downscale 3.0x",
+    "bilinear": false,
+    "gaussian_weight": false,
+    "matches": 52,
+    "correct_matches": 16,
+    "precision": 0.3076923076923077
+  },
+  {
+    "version": "V0 Baseline",
+    "condition": "Rotation 15deg",
+    "bilinear": false,
+    "gaussian_weight": false,
+    "matches": 211,
+    "correct_matches": 159,
+    "precision": 0.7535545023696683
+  },
+  {
+    "version": "V0 Baseline",
+    "condition": "Rotation 30deg",
+    "bilinear": false,
+    "gaussian_weight": false,
+    "matches": 341,
+    "correct_matches": 248,
+    "precision": 0.7272727272727273
+  },
+  {
+    "version": "V0 Baseline",
+    "condition": "Rotation 90deg",
+    "bilinear": false,
+    "gaussian_weight": false,
+    "matches": 709,
+    "correct_matches": 682,
+    "precision": 0.9619181946403385
+  },
+  {
+    "version": "V1 Bilinear",
+    "condition": "Downscale 1.5x",
+    "bilinear": true,
+    "gaussian_weight": false,
+    "matches": 260,
+    "correct_matches": 148,
+    "precision": 0.5692307692307692
+  },
+  {
+    "version": "V1 Bilinear",
+    "condition": "Downscale 2.0x",
+    "bilinear": true,
+    "gaussian_weight": false,
+    "matches": 147,
+    "correct_matches": 85,
+    "precision": 0.5782312925170068
+  },
+  {
+    "version": "V1 Bilinear",
+    "condition": "Downscale 3.0x",
+    "bilinear": true,
+    "gaussian_weight": false,
+    "matches": 72,
+    "correct_matches": 20,
+    "precision": 0.2777777777777778
+  },
+  {
+    "version": "V1 Bilinear",
+    "condition": "Rotation 15deg",
+    "bilinear": true,
+    "gaussian_weight": false,
+    "matches": 248,
+    "correct_matches": 174,
+    "precision": 0.7016129032258065
+  },
+  {
+    "version": "V1 Bilinear",
+    "condition": "Rotation 30deg",
+    "bilinear": true,
+    "gaussian_weight": false,
+    "matches": 428,
+    "correct_matches": 284,
+    "precision": 0.6635514018691588
+  },
+  {
+    "version": "V1 Bilinear",
+    "condition": "Rotation 90deg",
+    "bilinear": true,
+    "gaussian_weight": false,
+    "matches": 705,
+    "correct_matches": 679,
+    "precision": 0.9631205673758865
+  },
+  {
+    "version": "V2 Combined",
+    "condition": "Downscale 1.5x",
+    "bilinear": true,
+    "gaussian_weight": true,
+    "matches": 261,
+    "correct_matches": 148,
+    "precision": 0.5670498084291188
+  },
+  {
+    "version": "V2 Combined",
+    "condition": "Downscale 2.0x",
+    "bilinear": true,
+    "gaussian_weight": true,
+    "matches": 151,
+    "correct_matches": 82,
+    "precision": 0.543046357615894
+  },
+  {
+    "version": "V2 Combined",
+    "condition": "Downscale 3.0x",
+    "bilinear": true,
+    "gaussian_weight": true,
+    "matches": 66,
+    "correct_matches": 19,
+    "precision": 0.2878787878787879
+  },
+  {
+    "version": "V2 Combined",
+    "condition": "Rotation 15deg",
+    "bilinear": true,
+    "gaussian_weight": true,
+    "matches": 235,
+    "correct_matches": 170,
+    "precision": 0.723404255319149
+  },
+  {
+    "version": "V2 Combined",
+    "condition": "Rotation 30deg",
+    "bilinear": true,
+    "gaussian_weight": true,
+    "matches": 416,
+    "correct_matches": 277,
+    "precision": 0.6658653846153846
+  },
+  {
+    "version": "V2 Combined",
+    "condition": "Rotation 90deg",
+    "bilinear": true,
+    "gaussian_weight": true,
+    "matches": 704,
+    "correct_matches": 679,
+    "precision": 0.9644886363636364
+  },
+  {
+    "version": "V3 Gaussian",
+    "condition": "Downscale 1.5x",
+    "bilinear": false,
+    "gaussian_weight": true,
+    "matches": 246,
+    "correct_matches": 135,
+    "precision": 0.5487804878048781
+  },
+  {
+    "version": "V3 Gaussian",
+    "condition": "Downscale 2.0x",
+    "bilinear": false,
+    "gaussian_weight": true,
+    "matches": 150,
+    "correct_matches": 87,
+    "precision": 0.58
+  },
+  {
+    "version": "V3 Gaussian",
+    "condition": "Downscale 3.0x",
+    "bilinear": false,
+    "gaussian_weight": true,
+    "matches": 54,
+    "correct_matches": 16,
+    "precision": 0.2962962962962963
+  },
+  {
+    "version": "V3 Gaussian",
+    "condition": "Rotation 15deg",
+    "bilinear": false,
+    "gaussian_weight": true,
+    "matches": 204,
+    "correct_matches": 154,
+    "precision": 0.7549019607843137
+  },
+  {
+    "version": "V3 Gaussian",
+    "condition": "Rotation 30deg",
+    "bilinear": false,
+    "gaussian_weight": true,
+    "matches": 325,
+    "correct_matches": 237,
+    "precision": 0.7292307692307692
+  },
+  {
+    "version": "V3 Gaussian",
+    "condition": "Rotation 90deg",
+    "bilinear": false,
+    "gaussian_weight": true,
+    "matches": 714,
+    "correct_matches": 683,
+    "precision": 0.9565826330532213
+  }
+]

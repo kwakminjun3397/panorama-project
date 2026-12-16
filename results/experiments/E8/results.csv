@@ -1,0 +1,3 @@
+reference,reference_index,first_frame_area_stretch,last_frame_area_stretch,canvas_width,canvas_height,canvas_pixels,canvas_limit_pixels,status
+First,0,1.0,,,,,20000000,unbounded_or_invalid
+Middle,1,3.8960023690587615,2.7318583001684993,5113,1985,10149305,20000000,success

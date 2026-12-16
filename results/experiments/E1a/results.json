@@ -1,0 +1,92 @@
+[
+  {
+    "detector": "harris",
+    "condition": "Adjacent 0-1",
+    "matches": 226,
+    "correct_matches": 8,
+    "precision": 0.035398230088495575,
+    "evaluation": "estimated_manual_H",
+    "tolerance_px": 5.0
+  },
+  {
+    "detector": "harris",
+    "condition": "Adjacent 1-2",
+    "matches": 190,
+    "correct_matches": 107,
+    "precision": 0.5631578947368421,
+    "evaluation": "estimated_manual_H",
+    "tolerance_px": 5.0
+  },
+  {
+    "detector": "harris",
+    "condition": "Downscale 1.5x",
+    "matches": 60,
+    "correct_matches": 33,
+    "precision": 0.55,
+    "evaluation": "known_transform",
+    "tolerance_px": 2.0
+  },
+  {
+    "detector": "harris",
+    "condition": "Downscale 2.0x",
+    "matches": 42,
+    "correct_matches": 6,
+    "precision": 0.14285714285714285,
+    "evaluation": "known_transform",
+    "tolerance_px": 2.0
+  },
+  {
+    "detector": "harris",
+    "condition": "Downscale 3.0x",
+    "matches": 28,
+    "correct_matches": 1,
+    "precision": 0.03571428571428571,
+    "evaluation": "known_transform",
+    "tolerance_px": 2.0
+  },
+  {
+    "detector": "sift",
+    "condition": "Adjacent 0-1",
+    "matches": 203,
+    "correct_matches": 2,
+    "precision": 0.009852216748768473,
+    "evaluation": "estimated_manual_H",
+    "tolerance_px": 5.0
+  },
+  {
+    "detector": "sift",
+    "condition": "Adjacent 1-2",
+    "matches": 127,
+    "correct_matches": 61,
+    "precision": 0.48031496062992124,
+    "evaluation": "estimated_manual_H",
+    "tolerance_px": 5.0
+  },
+  {
+    "detector": "sift",
+    "condition": "Downscale 1.5x",
+    "matches": 246,
+    "correct_matches": 138,
+    "precision": 0.5609756097560976,
+    "evaluation": "known_transform",
+    "tolerance_px": 2.0
+  },
+  {
+    "detector": "sift",
+    "condition": "Downscale 2.0x",
+    "matches": 144,
+    "correct_matches": 87,
+    "precision": 0.6041666666666666,
+    "evaluation": "known_transform",
+    "tolerance_px": 2.0
+  },
+  {
+    "detector": "sift",
+    "condition": "Downscale 3.0x",
+    "matches": 52,
+    "correct_matches": 16,
+    "precision": 0.3076923076923077,
+    "evaluation": "known_transform",
+    "tolerance_px": 2.0
+  }
+]

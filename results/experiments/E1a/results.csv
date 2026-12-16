@@ -1,0 +1,11 @@
+detector,condition,matches,correct_matches,precision,evaluation,tolerance_px
+harris,Adjacent 0-1,226,8,0.035398230088495575,estimated_manual_H,5.0
+harris,Adjacent 1-2,190,107,0.5631578947368421,estimated_manual_H,5.0
+harris,Downscale 1.5x,60,33,0.55,known_transform,2.0
+harris,Downscale 2.0x,42,6,0.14285714285714285,known_transform,2.0
+harris,Downscale 3.0x,28,1,0.03571428571428571,known_transform,2.0
+sift,Adjacent 0-1,203,2,0.009852216748768473,estimated_manual_H,5.0
+sift,Adjacent 1-2,127,61,0.48031496062992124,estimated_manual_H,5.0
+sift,Downscale 1.5x,246,138,0.5609756097560976,known_transform,2.0
+sift,Downscale 2.0x,144,87,0.6041666666666666,known_transform,2.0
+sift,Downscale 3.0x,52,16,0.3076923076923077,known_transform,2.0

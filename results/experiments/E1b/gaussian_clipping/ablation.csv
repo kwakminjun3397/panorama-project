@@ -1,0 +1,3 @@
+removed,compared_version,delta_matches,delta_correct_matches,delta_precision_pp
+Gaussian Weighting,V3 Clipping,27,15,-0.36034457419988897
+Descriptor Clipping,V1 Gaussian,24,7,-0.694963259351844

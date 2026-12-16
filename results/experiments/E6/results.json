@@ -1,0 +1,52 @@
+[
+  {
+    "band_width": "0",
+    "overlap_pixels": 979015,
+    "mixed_pixels": 0,
+    "mixed_ratio": 0.0,
+    "mean_center_jump_rgb": 14.012340235844041,
+    "seam_samples": 1440,
+    "mean_mixed_input_difference_rgb": null,
+    "panorama": "results/experiments/E6/band_0.png"
+  },
+  {
+    "band_width": "10",
+    "overlap_pixels": 979015,
+    "mixed_pixels": 13691,
+    "mixed_ratio": 0.013984463976547857,
+    "mean_center_jump_rgb": 7.056604375429131,
+    "seam_samples": 1440,
+    "mean_mixed_input_difference_rgb": 17.294278610792816,
+    "panorama": "results/experiments/E6/band_10.png"
+  },
+  {
+    "band_width": "50",
+    "overlap_pixels": 979015,
+    "mixed_pixels": 71291,
+    "mixed_ratio": 0.0728191090024157,
+    "mean_center_jump_rgb": 7.146186108188598,
+    "seam_samples": 1440,
+    "mean_mixed_input_difference_rgb": 16.798040971284774,
+    "panorama": "results/experiments/E6/band_50.png"
+  },
+  {
+    "band_width": "200",
+    "overlap_pixels": 979015,
+    "mixed_pixels": 287291,
+    "mixed_ratio": 0.29344902784942006,
+    "mean_center_jump_rgb": 7.206415784551032,
+    "seam_samples": 1440,
+    "mean_mixed_input_difference_rgb": 16.31883069603395,
+    "panorama": "results/experiments/E6/band_200.png"
+  },
+  {
+    "band_width": "full",
+    "overlap_pixels": 979015,
+    "mixed_pixels": 976135,
+    "mixed_ratio": 0.9970582677487067,
+    "mean_center_jump_rgb": 7.225526854128129,
+    "seam_samples": 1440,
+    "mean_mixed_input_difference_rgb": 16.1247924935828,
+    "panorama": "results/experiments/E6/band_full.png"
+  }
+]

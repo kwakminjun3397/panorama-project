@@ -1,0 +1,25 @@
+version,condition,bilinear,gaussian_weight,descriptor_clipping,clipping_threshold,matches,correct_matches,precision
+V0 Baseline,Downscale 1.5x,False,False,False,,246,138,0.5609756097560976
+V0 Baseline,Downscale 2.0x,False,False,False,,144,87,0.6041666666666666
+V0 Baseline,Downscale 3.0x,False,False,False,,52,16,0.3076923076923077
+V0 Baseline,Rotation 15deg,False,False,False,,211,159,0.7535545023696683
+V0 Baseline,Rotation 30deg,False,False,False,,341,248,0.7272727272727273
+V0 Baseline,Rotation 90deg,False,False,False,,709,682,0.9619181946403385
+V1 Gaussian,Downscale 1.5x,False,True,False,,246,135,0.5487804878048781
+V1 Gaussian,Downscale 2.0x,False,True,False,,150,87,0.58
+V1 Gaussian,Downscale 3.0x,False,True,False,,54,16,0.2962962962962963
+V1 Gaussian,Rotation 15deg,False,True,False,,204,154,0.7549019607843137
+V1 Gaussian,Rotation 30deg,False,True,False,,325,237,0.7292307692307692
+V1 Gaussian,Rotation 90deg,False,True,False,,714,683,0.9565826330532213
+V2 Combined,Downscale 1.5x,False,True,True,0.2,241,135,0.5601659751037344
+V2 Combined,Downscale 2.0x,False,True,True,0.2,142,86,0.6056338028169014
+V2 Combined,Downscale 3.0x,False,True,True,0.2,55,17,0.3090909090909091
+V2 Combined,Rotation 15deg,False,True,True,0.2,196,155,0.7908163265306123
+V2 Combined,Rotation 30deg,False,True,True,0.2,316,229,0.7246835443037974
+V2 Combined,Rotation 90deg,False,True,True,0.2,719,683,0.9499304589707928
+V3 Clipping,Downscale 1.5x,False,False,True,0.2,236,141,0.597457627118644
+V3 Clipping,Downscale 2.0x,False,False,True,0.2,141,84,0.5957446808510638
+V3 Clipping,Downscale 3.0x,False,False,True,0.2,68,16,0.23529411764705882
+V3 Clipping,Rotation 15deg,False,False,True,0.2,201,159,0.7910447761194029
+V3 Clipping,Rotation 30deg,False,False,True,0.2,331,239,0.7220543806646526
+V3 Clipping,Rotation 90deg,False,False,True,0.2,719,681,0.9471488178025035

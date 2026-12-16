@@ -1,0 +1,17 @@
+region,method,interpolation,expected_pixels,valid_pixels,holes,hole_ratio,outside_reference_pixels
+Frame 0,inverse,bilinear,3582764,3582764,0,0.0,0
+Frame 0,inverse,nearest,3582764,3582764,0,0.0,0
+Frame 0,forward,nearest,3582764,845543,2739130,0.7645298434393111,1909
+Frame 0,forward,bilinear,3582764,1990567,1598110,0.446055056933697,5913
+Frame 1,inverse,bilinear,921600,921600,0,0.0,0
+Frame 1,inverse,nearest,921600,921600,0,0.0,0
+Frame 1,forward,nearest,921600,921600,0,0.0,0
+Frame 1,forward,bilinear,921600,921600,0,0.0,0
+Frame 2,inverse,bilinear,2512212,2512212,0,0.0,0
+Frame 2,inverse,nearest,2512212,2512212,0,0.0,0
+Frame 2,forward,nearest,2512212,827728,1686332,0.6712538591488298,1848
+Frame 2,forward,bilinear,2512212,1796809,721189,0.2870733043230428,5786
+Panorama union,inverse,bilinear,6037561,6037561,0,0.0,0
+Panorama union,inverse,nearest,6037561,6037561,0,0.0,0
+Panorama union,forward,nearest,6037561,1787687,4252401,0.7043243124168849,2527
+Panorama union,forward,bilinear,6037561,3727405,2319299,0.3841450214747313,9143

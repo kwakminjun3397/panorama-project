@@ -1,0 +1,5 @@
+version,gaussian_weight,descriptor_clipping,matches,correct_matches,precision
+V0 Baseline,False,False,1703,1330,0.7809747504403993
+V1 Gaussian,True,False,1693,1312,0.7749556999409333
+V2 Combined,True,True,1669,1305,0.7819053325344517
+V3 Clipping,False,True,1696,1320,0.7783018867924528

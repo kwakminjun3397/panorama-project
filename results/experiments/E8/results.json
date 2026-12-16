@@ -1,0 +1,24 @@
+[
+  {
+    "reference": "First",
+    "reference_index": 0,
+    "first_frame_area_stretch": 1.0,
+    "last_frame_area_stretch": null,
+    "canvas_width": null,
+    "canvas_height": null,
+    "canvas_pixels": null,
+    "canvas_limit_pixels": 20000000,
+    "status": "unbounded_or_invalid"
+  },
+  {
+    "reference": "Middle",
+    "reference_index": 1,
+    "first_frame_area_stretch": 3.8960023690587615,
+    "last_frame_area_stretch": 2.7318583001684993,
+    "canvas_width": 5113,
+    "canvas_height": 1985,
+    "canvas_pixels": 10149305,
+    "canvas_limit_pixels": 20000000,
+    "status": "success"
+  }
+]

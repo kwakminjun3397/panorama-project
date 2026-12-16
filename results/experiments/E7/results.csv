@@ -1,0 +1,5 @@
+interval,start_src_frame,last_src_frame,frames,pairs,failed_pairs,mean_inliers,min_inliers,endpoint_error_px,endpoint_reference,endpoint_points,direct_reference_inliers,direct_reference_error_px,relative_drift_vs_every5_px,source_video
+5,0,300,61,60,0,466.93333333333334,325,610.4303920285834,direct_RANSAC_inliers_proxy,9,9,0.6370165663351057,0.0,data/videos/set1_trimmed.mp4
+15,0,300,21,20,0,388.15,263,551.7146714723046,direct_RANSAC_inliers_proxy,9,9,0.6370165663351057,153.0429197690428,data/videos/set1_trimmed.mp4
+30,0,300,11,10,0,298.5,223,503.2306844392158,direct_RANSAC_inliers_proxy,9,9,0.6370165663351057,331.90807881794103,data/videos/set1_trimmed.mp4
+60,0,300,6,5,0,201.2,150,435.86620365509805,direct_RANSAC_inliers_proxy,9,9,0.6370165663351057,552.1219247123157,data/videos/set1_trimmed.mp4

@@ -1,0 +1,148 @@
+{
+  "num_frames": 2,
+  "descriptor_version": "baseline",
+  "detector": "sift",
+  "ratio_threshold": 0.75,
+  "ransac_iterations": 500,
+  "ransac_threshold": 3.0,
+  "normalize": true,
+  "refit": true,
+  "seed": 42,
+  "reference_index": 1,
+  "warping_method": "inverse",
+  "interpolation": "bilinear",
+  "band_width": null,
+  "canvas_height": 1098,
+  "canvas_width": 3164,
+  "valid_pixels": 1878049,
+  "pairs": [
+    {
+      "iterations": 500,
+      "valid_models": 489,
+      "sample_inlier_count": 9,
+      "inlier_count": 10,
+      "inlier_ratio": 0.04405286343612335,
+      "mean_inlier_error": 0.9135906211065908,
+      "required_iterations": 1222780,
+      "refit_success": true,
+      "pair": "0-1",
+      "matches": 227,
+      "descriptors_a": 986,
+      "descriptors_b": 971
+    }
+  ],
+  "pairwise_homographies": [
+    [
+      [
+        2.2379326197691016,
+        5.567908921609769,
+        -1269.199139148415
+      ],
+      [
+        -0.05384042315414477,
+        3.844378229228584,
+        -248.9827770677031
+      ],
+      [
+        -0.00012366373587238596,
+        0.006155848492906184,
+        1.0
+      ]
+    ]
+  ],
+  "chained_homographies": [
+    [
+      [
+        2.2379326197691016,
+        5.567908921609769,
+        -1269.199139148415
+      ],
+      [
+        -0.05384042315414477,
+        3.844378229228584,
+        -248.9827770677031
+      ],
+      [
+        -0.00012366373587238596,
+        0.006155848492906184,
+        1.0
+      ]
+    ],
+    [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  ],
+  "canvas_homographies": [
+    [
+      [
+        2.0808796752111713,
+        13.385836507600622,
+        0.8008608515849573
+      ],
+      [
+        -0.10058531531390666,
+        6.171288959547121,
+        129.0172229322969
+      ],
+      [
+        -0.00012366373587238596,
+        0.006155848492906184,
+        1.0
+      ]
+    ],
+    [
+      [
+        1.0,
+        0.0,
+        1270.0
+      ],
+      [
+        0.0,
+        1.0,
+        378.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  ],
+  "canvas_translation": [
+    [
+      1.0,
+      0.0,
+      1270.0
+    ],
+    [
+      0.0,
+      1.0,
+      378.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dataset": 2,
+  "frames": [
+    "frame_000.jpg",
+    "frame_001.jpg"
+  ],
+  "status": "success"
+}

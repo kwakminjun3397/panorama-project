@@ -1,0 +1,162 @@
+[
+  {
+    "region": "Frame 0",
+    "method": "inverse",
+    "interpolation": "bilinear",
+    "expected_pixels": 3582764,
+    "valid_pixels": 3582764,
+    "holes": 0,
+    "hole_ratio": 0.0,
+    "outside_reference_pixels": 0
+  },
+  {
+    "region": "Frame 0",
+    "method": "inverse",
+    "interpolation": "nearest",
+    "expected_pixels": 3582764,
+    "valid_pixels": 3582764,
+    "holes": 0,
+    "hole_ratio": 0.0,
+    "outside_reference_pixels": 0
+  },
+  {
+    "region": "Frame 0",
+    "method": "forward",
+    "interpolation": "nearest",
+    "expected_pixels": 3582764,
+    "valid_pixels": 845543,
+    "holes": 2739130,
+    "hole_ratio": 0.7645298434393111,
+    "outside_reference_pixels": 1909
+  },
+  {
+    "region": "Frame 0",
+    "method": "forward",
+    "interpolation": "bilinear",
+    "expected_pixels": 3582764,
+    "valid_pixels": 1990567,
+    "holes": 1598110,
+    "hole_ratio": 0.446055056933697,
+    "outside_reference_pixels": 5913
+  },
+  {
+    "region": "Frame 1",
+    "method": "inverse",
+    "interpolation": "bilinear",
+    "expected_pixels": 921600,
+    "valid_pixels": 921600,
+    "holes": 0,
+    "hole_ratio": 0.0,
+    "outside_reference_pixels": 0
+  },
+  {
+    "region": "Frame 1",
+    "method": "inverse",
+    "interpolation": "nearest",
+    "expected_pixels": 921600,
+    "valid_pixels": 921600,
+    "holes": 0,
+    "hole_ratio": 0.0,
+    "outside_reference_pixels": 0
+  },
+  {
+    "region": "Frame 1",
+    "method": "forward",
+    "interpolation": "nearest",
+    "expected_pixels": 921600,
+    "valid_pixels": 921600,
+    "holes": 0,
+    "hole_ratio": 0.0,
+    "outside_reference_pixels": 0
+  },
+  {
+    "region": "Frame 1",
+    "method": "forward",
+    "interpolation": "bilinear",
+    "expected_pixels": 921600,
+    "valid_pixels": 921600,
+    "holes": 0,
+    "hole_ratio": 0.0,
+    "outside_reference_pixels": 0
+  },
+  {
+    "region": "Frame 2",
+    "method": "inverse",
+    "interpolation": "bilinear",
+    "expected_pixels": 2512212,
+    "valid_pixels": 2512212,
+    "holes": 0,
+    "hole_ratio": 0.0,
+    "outside_reference_pixels": 0
+  },
+  {
+    "region": "Frame 2",
+    "method": "inverse",
+    "interpolation": "nearest",
+    "expected_pixels": 2512212,
+    "valid_pixels": 2512212,
+    "holes": 0,
+    "hole_ratio": 0.0,
+    "outside_reference_pixels": 0
+  },
+  {
+    "region": "Frame 2",
+    "method": "forward",
+    "interpolation": "nearest",
+    "expected_pixels": 2512212,
+    "valid_pixels": 827728,
+    "holes": 1686332,
+    "hole_ratio": 0.6712538591488298,
+    "outside_reference_pixels": 1848
+  },
+  {
+    "region": "Frame 2",
+    "method": "forward",
+    "interpolation": "bilinear",
+    "expected_pixels": 2512212,
+    "valid_pixels": 1796809,
+    "holes": 721189,
+    "hole_ratio": 0.2870733043230428,
+    "outside_reference_pixels": 5786
+  },
+  {
+    "region": "Panorama union",
+    "method": "inverse",
+    "interpolation": "bilinear",
+    "expected_pixels": 6037561,
+    "valid_pixels": 6037561,
+    "holes": 0,
+    "hole_ratio": 0.0,
+    "outside_reference_pixels": 0
+  },
+  {
+    "region": "Panorama union",
+    "method": "inverse",
+    "interpolation": "nearest",
+    "expected_pixels": 6037561,
+    "valid_pixels": 6037561,
+    "holes": 0,
+    "hole_ratio": 0.0,
+    "outside_reference_pixels": 0
+  },
+  {
+    "region": "Panorama union",
+    "method": "forward",
+    "interpolation": "nearest",
+    "expected_pixels": 6037561,
+    "valid_pixels": 1787687,
+    "holes": 4252401,
+    "hole_ratio": 0.7043243124168849,
+    "outside_reference_pixels": 2527
+  },
+  {
+    "region": "Panorama union",
+    "method": "forward",
+    "interpolation": "bilinear",
+    "expected_pixels": 6037561,
+    "valid_pixels": 3727405,
+    "holes": 2319299,
+    "hole_ratio": 0.3841450214747313,
+    "outside_reference_pixels": 9143
+  }
+]

@@ -1,0 +1,7 @@
+reference,reference_index,frame,area_stretch,status
+First,0,0,1.0,success
+First,0,1,3.1721541236105346,success
+First,0,2,,unbounded_or_invalid
+Middle,1,0,3.8960023690587615,success
+Middle,1,1,1.0,success
+Middle,1,2,2.7318583001684993,success

@@ -1,0 +1,25 @@
+version,condition,bilinear,gaussian_weight,matches,correct_matches,precision
+V0 Baseline,Downscale 1.5x,False,False,246,138,0.5609756097560976
+V0 Baseline,Downscale 2.0x,False,False,144,87,0.6041666666666666
+V0 Baseline,Downscale 3.0x,False,False,52,16,0.3076923076923077
+V0 Baseline,Rotation 15deg,False,False,211,159,0.7535545023696683
+V0 Baseline,Rotation 30deg,False,False,341,248,0.7272727272727273
+V0 Baseline,Rotation 90deg,False,False,709,682,0.9619181946403385
+V1 Bilinear,Downscale 1.5x,True,False,260,148,0.5692307692307692
+V1 Bilinear,Downscale 2.0x,True,False,147,85,0.5782312925170068
+V1 Bilinear,Downscale 3.0x,True,False,72,20,0.2777777777777778
+V1 Bilinear,Rotation 15deg,True,False,248,174,0.7016129032258065
+V1 Bilinear,Rotation 30deg,True,False,428,284,0.6635514018691588
+V1 Bilinear,Rotation 90deg,True,False,705,679,0.9631205673758865
+V2 Combined,Downscale 1.5x,True,True,261,148,0.5670498084291188
+V2 Combined,Downscale 2.0x,True,True,151,82,0.543046357615894
+V2 Combined,Downscale 3.0x,True,True,66,19,0.2878787878787879
+V2 Combined,Rotation 15deg,True,True,235,170,0.723404255319149
+V2 Combined,Rotation 30deg,True,True,416,277,0.6658653846153846
+V2 Combined,Rotation 90deg,True,True,704,679,0.9644886363636364
+V3 Gaussian,Downscale 1.5x,False,True,246,135,0.5487804878048781
+V3 Gaussian,Downscale 2.0x,False,True,150,87,0.58
+V3 Gaussian,Downscale 3.0x,False,True,54,16,0.2962962962962963
+V3 Gaussian,Rotation 15deg,False,True,204,154,0.7549019607843137
+V3 Gaussian,Rotation 30deg,False,True,325,237,0.7292307692307692
+V3 Gaussian,Rotation 90deg,False,True,714,683,0.9565826330532213

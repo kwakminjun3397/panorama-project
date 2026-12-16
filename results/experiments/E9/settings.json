@@ -1,0 +1,14 @@
+{
+  "detector": "sift",
+  "ratio_threshold": 0.75,
+  "iterations": 500,
+  "threshold": 3.0,
+  "normalize": true,
+  "refit": true,
+  "seed": 42,
+  "method": "inverse",
+  "interpolation": "bilinear",
+  "band_width": null,
+  "reference_policy": "middle",
+  "descriptor_version": "baseline"
+}

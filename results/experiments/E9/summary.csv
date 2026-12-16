@@ -1,0 +1,3 @@
+dataset,frames,evaluated_pairs,matches,inliers,pooled_inlier_ratio,checkpoint_pairs,mean_checkpoint_error_px,canvas_width,canvas_height,pipeline_status,error
+Set 1,3,2,330,189,0.5727272727272728,2,10.803500428059829,5113,1985,success,
+Set 2,2,1,227,10,0.04405286343612335,1,521.8547430959254,3164,1098,success,
